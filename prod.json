@@ -1,0 +1,122 @@
+[
+  {
+    "name": "Classic Cotton T-Shirt",
+    "image": "https://example.com/images/tshirt.jpg",
+    "price": 599,
+    "description": "Comfortable cotton t-shirt for everyday wear.",
+    "inStock": true,
+    "noOfSales": 120,
+    "color": "Black",
+    "tags": ["clothing", "t-shirt", "casual"],
+    "qty": 50,
+    "size": "M"
+  },
+  {
+    "name": "Slim Fit Denim Jeans",
+    "image": "https://example.com/images/jeans.jpg",
+    "price": 1499,
+    "description": "Stylish slim fit denim jeans for men.",
+    "inStock": true,
+    "noOfSales": 85,
+    "color": "Blue",
+    "tags": ["clothing", "jeans", "denim"],
+    "qty": 30,
+    "size": "L"
+  },
+  {
+    "name": "Wireless Bluetooth Headphones",
+    "image": "https://example.com/images/headphones.jpg",
+    "price": 2499,
+    "description": "Wireless headphones with clear sound and comfortable ear cushions.",
+    "inStock": true,
+    "noOfSales": 200,
+    "color": "White",
+    "tags": ["electronics", "headphones", "audio"],
+    "qty": 25,
+    "size": "Standard"
+  },
+  {
+    "name": "Running Sneakers",
+    "image": "https://example.com/images/sneakers.jpg",
+    "price": 2999,
+    "description": "Lightweight sneakers suitable for running and daily activities.",
+    "inStock": true,
+    "noOfSales": 95,
+    "color": "Gray",
+    "tags": ["shoes", "sneakers", "sports"],
+    "qty": 40,
+    "size": "42"
+  },
+  {
+    "name": "Leather Wallet",
+    "image": "https://example.com/images/wallet.jpg",
+    "price": 899,
+    "description": "Compact wallet with multiple card slots and a cash compartment.",
+    "inStock": true,
+    "noOfSales": 75,
+    "color": "Brown",
+    "tags": ["accessories", "wallet", "leather"],
+    "qty": 60,
+    "size": "Standard"
+  },
+  {
+    "name": "Smart Watch",
+    "image": "https://example.com/images/smartwatch.jpg",
+    "price": 3999,
+    "description": "Smartwatch with fitness tracking and notification support.",
+    "inStock": true,
+    "noOfSales": 150,
+    "color": "Black",
+    "tags": ["electronics", "smartwatch", "fitness"],
+    "qty": 20,
+    "size": "Standard"
+  },
+  {
+    "name": "Casual Backpack",
+    "image": "https://example.com/images/backpack.jpg",
+    "price": 1799,
+    "description": "Durable backpack with spacious compartments for everyday use.",
+    "inStock": true,
+    "noOfSales": 65,
+    "color": "Navy Blue",
+    "tags": ["bags", "backpack", "travel"],
+    "qty": 35,
+    "size": "Large"
+  },
+  {
+    "name": "Ceramic Coffee Mug",
+    "image": "https://example.com/images/mug.jpg",
+    "price": 349,
+    "description": "Classic ceramic mug suitable for coffee, tea, and other beverages.",
+    "inStock": true,
+    "noOfSales": 110,
+    "color": "White",
+    "tags": ["home", "kitchen", "mug"],
+    "qty": 100,
+    "size": "350ml"
+  },
+  {
+    "name": "Mechanical Gaming Keyboard",
+    "image": "https://example.com/images/keyboard.jpg",
+    "price": 4599,
+    "description": "Mechanical keyboard with responsive keys for gaming and typing.",
+    "inStock": true,
+    "noOfSales": 180,
+    "color": "Black",
+    "tags": ["electronics", "keyboard", "gaming"],
+    "qty": 15,
+    "size": "Full Size"
+  },
+  {
+    "name": "Sunglasses",
+    "image": "https://example.com/images/sunglasses.jpg",
+    "price": 799,
+    "description": "Classic sunglasses with UV-protective lenses.",
+    "inStock": false,
+    "noOfSales": 45,
+    "color": "Black",
+    "tags": ["accessories", "sunglasses", "fashion"],
+    "qty": 0,
+    "size": "Standard"
+  }
+]
