@@ -10,7 +10,8 @@ router.get('/', (req, res) => {
 router.get(`/paginate`, async (req, res) => {
 
     let page = 1;
-    let limit = 16;
+    // No page or limit given: return every product (0 means no limit)
+    let limit = req.query.page ? 16 : 0;
 
     if (req.query.page) {
         page = Number(req.query.page);

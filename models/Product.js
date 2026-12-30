@@ -37,6 +37,6 @@ const productSchema = new Schema({
     },
 }, {timestamps: true});
 
-const Product = mongoose.model('Product', productSchema, 'ecom');
+const Product = mongoose.model('Product', productSchema, 'products');
 
 export default Product;
