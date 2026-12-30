@@ -1,6 +1,5 @@
 import express from 'express';
 import Product from "../models/Product.js";
-import {faker} from "@faker-js/faker";
 
 const router = express.Router();
 
@@ -31,6 +30,7 @@ router.get(`/paginate`, async (req, res) => {
         // products = await Product.find()
     } catch (e) {
         console.error(e)
+        return res.status(500).json({msg: "Failed to load products"});
     }
 
     return res.status(200).json(products);

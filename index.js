@@ -14,7 +14,12 @@ app.use(cors());
 app.use(express.json());
 
 const PORT = process.env.PORT || 3001;
-const MONGO_URI = process.env.MONGO_URI || "mongodb+srv://rahamatj:helloatlas@ecom.efsfdja.mongodb.net/mern_ecom";
+const MONGO_URI = process.env.MONGO_URI;
+
+if (!MONGO_URI) {
+    console.error('❌ MONGO_URI environment variable is not set');
+    process.exit(1);
+}
 
 // Root route
 app.get('/', (req, res) => {
